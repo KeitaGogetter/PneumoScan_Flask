@@ -48,7 +48,7 @@ if __name__ == '__main__':
     t = threading.Thread(target=start_flask, daemon=True)
     t.start()
     webview.create_window(
-        "Pneumonia Detector",
+        "PneumoScan",
         "http://127.0.0.1:5000",
         width=900,
         height=700,

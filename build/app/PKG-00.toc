@@ -61,25 +61,25 @@
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\webview\\lib\\Microsoft.Web.WebView2.WinForms.dll',
    'BINARY'),
+  ('webview\\lib\\runtimes\\win-x86\\native\\WebView2Loader.dll',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\webview\\lib\\runtimes\\win-x86\\native\\WebView2Loader.dll',
+   'BINARY'),
   ('webview\\lib\\WebBrowserInterop.x86.dll',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\webview\\lib\\WebBrowserInterop.x86.dll',
-   'BINARY'),
-  ('webview\\lib\\runtimes\\win-x64\\native\\WebView2Loader.dll',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\webview\\lib\\runtimes\\win-x64\\native\\WebView2Loader.dll',
    'BINARY'),
   ('webview\\lib\\runtimes\\win-arm64\\native\\WebView2Loader.dll',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\webview\\lib\\runtimes\\win-arm64\\native\\WebView2Loader.dll',
    'BINARY'),
-  ('webview\\lib\\runtimes\\win-x86\\native\\WebView2Loader.dll',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\webview\\lib\\runtimes\\win-x86\\native\\WebView2Loader.dll',
-   'BINARY'),
   ('webview\\lib\\Microsoft.Web.WebView2.Core.dll',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\webview\\lib\\Microsoft.Web.WebView2.Core.dll',
+   'BINARY'),
+  ('webview\\lib\\runtimes\\win-x64\\native\\WebView2Loader.dll',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\webview\\lib\\runtimes\\win-x64\\native\\WebView2Loader.dll',
    'BINARY'),
   ('python313.dll',
    'C:\\Users\\Abubacarr\\AppData\\Local\\Programs\\Python\\Python313\\python313.dll',
@@ -88,13 +88,13 @@
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\pythonnet\\runtime\\Python.Runtime.dll',
    'BINARY'),
-  ('clr_loader\\ffi\\dlls\\amd64\\ClrLoader.dll',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\clr_loader\\ffi\\dlls\\amd64\\ClrLoader.dll',
-   'BINARY'),
   ('clr_loader\\ffi\\dlls\\x86\\ClrLoader.dll',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\clr_loader\\ffi\\dlls\\x86\\ClrLoader.dll',
+   'BINARY'),
+  ('clr_loader\\ffi\\dlls\\amd64\\ClrLoader.dll',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\clr_loader\\ffi\\dlls\\amd64\\ClrLoader.dll',
    'BINARY'),
   ('_lzma.pyd',
    'C:\\Users\\Abubacarr\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_lzma.pyd',
@@ -170,6 +170,9 @@
   ('VCRUNTIME140_1.dll',
    'C:\\Users\\Abubacarr\\AppData\\Local\\Programs\\Python\\Python313\\VCRUNTIME140_1.dll',
    'BINARY'),
+  ('static\\app.ico',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia Flask\\static\\app.ico',
+   'DATA'),
   ('static\\style.css',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia Flask\\static\\style.css',
    'DATA'),
@@ -216,42 +219,42 @@
   ('uploads\\IMG_4517.jpg',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia Flask\\uploads\\IMG_4517.jpg',
    'DATA'),
-  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\METADATA',
+  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\LICENSE',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\METADATA',
-   'DATA'),
-  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\REQUESTED',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\REQUESTED',
+   'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\LICENSE',
    'DATA'),
   ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\RECORD',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\RECORD',
    'DATA'),
+  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\INSTALLER',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\INSTALLER',
+   'DATA'),
   ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\WHEEL',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\WHEEL',
+   'DATA'),
+  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\METADATA',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\METADATA',
    'DATA'),
   ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\top_level.txt',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\top_level.txt',
    'DATA'),
-  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\LICENSE',
+  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\REQUESTED',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\LICENSE',
-   'DATA'),
-  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\INSTALLER',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\INSTALLER',
+   'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\REQUESTED',
    'DATA'),
   ('setuptools\\_vendor\\jaraco\\text\\Lorem ipsum.txt',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\setuptools\\_vendor\\jaraco\\text\\Lorem '
    'ipsum.txt',
    'DATA'),
-  ('webview\\lib\\pywebview-android.jar',
+  ('webview\\js\\state.js',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\webview\\lib\\pywebview-android.jar',
+   'Flask\\exe_File\\Lib\\site-packages\\webview\\js\\state.js',
    'DATA'),
   ('webview\\js\\finish.js',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
@@ -261,133 +264,133 @@
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\webview\\js\\lib\\dom_json.js',
    'DATA'),
-  ('webview\\js\\state.js',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\webview\\js\\state.js',
-   'DATA'),
   ('webview\\js\\customize.js',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\webview\\js\\customize.js',
-   'DATA'),
-  ('webview\\js\\lib\\polyfill.js',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\webview\\js\\lib\\polyfill.js',
    'DATA'),
   ('webview\\js\\api.js',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\webview\\js\\api.js',
    'DATA'),
-  ('itsdangerous-2.2.0.dist-info\\WHEEL',
+  ('webview\\lib\\pywebview-android.jar',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\itsdangerous-2.2.0.dist-info\\WHEEL',
+   'Flask\\exe_File\\Lib\\site-packages\\webview\\lib\\pywebview-android.jar',
    'DATA'),
-  ('werkzeug-3.1.3.dist-info\\WHEEL',
+  ('webview\\js\\lib\\polyfill.js',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\werkzeug-3.1.3.dist-info\\WHEEL',
-   'DATA'),
-  ('flask-3.1.2.dist-info\\REQUESTED',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\REQUESTED',
-   'DATA'),
-  ('click-8.3.0.dist-info\\METADATA',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\click-8.3.0.dist-info\\METADATA',
-   'DATA'),
-  ('click-8.3.0.dist-info\\WHEEL',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\click-8.3.0.dist-info\\WHEEL',
-   'DATA'),
-  ('flask-3.1.2.dist-info\\licenses\\LICENSE.txt',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\licenses\\LICENSE.txt',
-   'DATA'),
-  ('flask-3.1.2.dist-info\\entry_points.txt',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\entry_points.txt',
-   'DATA'),
-  ('flask-3.1.2.dist-info\\WHEEL',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\WHEEL',
-   'DATA'),
-  ('markupsafe-3.0.3.dist-info\\INSTALLER',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\INSTALLER',
-   'DATA'),
-  ('click-8.3.0.dist-info\\licenses\\LICENSE.txt',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\click-8.3.0.dist-info\\licenses\\LICENSE.txt',
-   'DATA'),
-  ('flask-3.1.2.dist-info\\METADATA',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\METADATA',
-   'DATA'),
-  ('itsdangerous-2.2.0.dist-info\\RECORD',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\itsdangerous-2.2.0.dist-info\\RECORD',
+   'Flask\\exe_File\\Lib\\site-packages\\webview\\js\\lib\\polyfill.js',
    'DATA'),
   ('werkzeug-3.1.3.dist-info\\METADATA',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\werkzeug-3.1.3.dist-info\\METADATA',
    'DATA'),
-  ('werkzeug-3.1.3.dist-info\\INSTALLER',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\werkzeug-3.1.3.dist-info\\INSTALLER',
-   'DATA'),
-  ('werkzeug-3.1.3.dist-info\\LICENSE.txt',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\werkzeug-3.1.3.dist-info\\LICENSE.txt',
-   'DATA'),
   ('markupsafe-3.0.3.dist-info\\WHEEL',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\WHEEL',
-   'DATA'),
-  ('itsdangerous-2.2.0.dist-info\\INSTALLER',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\itsdangerous-2.2.0.dist-info\\INSTALLER',
-   'DATA'),
-  ('click-8.3.0.dist-info\\INSTALLER',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\click-8.3.0.dist-info\\INSTALLER',
-   'DATA'),
-  ('markupsafe-3.0.3.dist-info\\RECORD',
-   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\RECORD',
    'DATA'),
   ('click-8.3.0.dist-info\\RECORD',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\click-8.3.0.dist-info\\RECORD',
    'DATA'),
-  ('markupsafe-3.0.3.dist-info\\licenses\\LICENSE.txt',
+  ('flask-3.1.2.dist-info\\licenses\\LICENSE.txt',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\licenses\\LICENSE.txt',
+   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\licenses\\LICENSE.txt',
    'DATA'),
-  ('markupsafe-3.0.3.dist-info\\top_level.txt',
+  ('markupsafe-3.0.3.dist-info\\RECORD',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\top_level.txt',
+   'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\RECORD',
    'DATA'),
-  ('flask-3.1.2.dist-info\\RECORD',
+  ('itsdangerous-2.2.0.dist-info\\INSTALLER',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\RECORD',
+   'Flask\\exe_File\\Lib\\site-packages\\itsdangerous-2.2.0.dist-info\\INSTALLER',
+   'DATA'),
+  ('werkzeug-3.1.3.dist-info\\WHEEL',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\werkzeug-3.1.3.dist-info\\WHEEL',
+   'DATA'),
+  ('click-8.3.0.dist-info\\METADATA',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\click-8.3.0.dist-info\\METADATA',
    'DATA'),
   ('flask-3.1.2.dist-info\\INSTALLER',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\INSTALLER',
    'DATA'),
-  ('itsdangerous-2.2.0.dist-info\\METADATA',
+  ('markupsafe-3.0.3.dist-info\\METADATA',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\itsdangerous-2.2.0.dist-info\\METADATA',
+   'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\METADATA',
+   'DATA'),
+  ('click-8.3.0.dist-info\\licenses\\LICENSE.txt',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\click-8.3.0.dist-info\\licenses\\LICENSE.txt',
+   'DATA'),
+  ('flask-3.1.2.dist-info\\entry_points.txt',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\entry_points.txt',
+   'DATA'),
+  ('markupsafe-3.0.3.dist-info\\top_level.txt',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\top_level.txt',
+   'DATA'),
+  ('itsdangerous-2.2.0.dist-info\\WHEEL',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\itsdangerous-2.2.0.dist-info\\WHEEL',
+   'DATA'),
+  ('werkzeug-3.1.3.dist-info\\INSTALLER',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\werkzeug-3.1.3.dist-info\\INSTALLER',
+   'DATA'),
+  ('flask-3.1.2.dist-info\\METADATA',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\METADATA',
    'DATA'),
   ('werkzeug-3.1.3.dist-info\\RECORD',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\werkzeug-3.1.3.dist-info\\RECORD',
    'DATA'),
+  ('flask-3.1.2.dist-info\\WHEEL',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\WHEEL',
+   'DATA'),
+  ('werkzeug-3.1.3.dist-info\\LICENSE.txt',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\werkzeug-3.1.3.dist-info\\LICENSE.txt',
+   'DATA'),
+  ('click-8.3.0.dist-info\\WHEEL',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\click-8.3.0.dist-info\\WHEEL',
+   'DATA'),
+  ('itsdangerous-2.2.0.dist-info\\METADATA',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\itsdangerous-2.2.0.dist-info\\METADATA',
+   'DATA'),
+  ('itsdangerous-2.2.0.dist-info\\RECORD',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\itsdangerous-2.2.0.dist-info\\RECORD',
+   'DATA'),
   ('itsdangerous-2.2.0.dist-info\\LICENSE.txt',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
    'Flask\\exe_File\\Lib\\site-packages\\itsdangerous-2.2.0.dist-info\\LICENSE.txt',
    'DATA'),
-  ('markupsafe-3.0.3.dist-info\\METADATA',
+  ('click-8.3.0.dist-info\\INSTALLER',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
-   'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\METADATA',
+   'Flask\\exe_File\\Lib\\site-packages\\click-8.3.0.dist-info\\INSTALLER',
+   'DATA'),
+  ('flask-3.1.2.dist-info\\REQUESTED',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\REQUESTED',
+   'DATA'),
+  ('markupsafe-3.0.3.dist-info\\INSTALLER',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\INSTALLER',
+   'DATA'),
+  ('flask-3.1.2.dist-info\\RECORD',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\flask-3.1.2.dist-info\\RECORD',
+   'DATA'),
+  ('markupsafe-3.0.3.dist-info\\licenses\\LICENSE.txt',
+   'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
+   'Flask\\exe_File\\Lib\\site-packages\\markupsafe-3.0.3.dist-info\\licenses\\LICENSE.txt',
    'DATA'),
   ('base_library.zip',
    'C:\\Users\\Abubacarr\\Desktop\\Pneumonia '
