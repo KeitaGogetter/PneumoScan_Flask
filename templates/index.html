@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pneumonia Diagnosis App</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🩺 Pneumonia Detection System</h1>
+    <p>Upload a chest X-ray image to analyze for signs of pneumonia using AI.</p>
+
+    {% if error %}
+      <div class="error">{{ error }}</div>
+    {% endif %}
+
+    <form method="POST" action="/predict" enctype="multipart/form-data">
+      <input type="file" name="file" accept="image/*" required>
+      <button type="submit">Analyze X-Ray</button>
+    </form>
+
+    {% if image %}
+      <div class="preview">
+        <h2>Uploaded Image:</h2>
+        <img src="{{ url_for('uploaded_file', filename=image) }}" alt="Uploaded X-ray">
+
+
+      </div>
+    {% endif %}
+
+    {% if result %}
+      <div class="result">
+        <h2>{{ result }}</h2>
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>
